@@ -7,7 +7,7 @@
   color-scheme: dark;
   --bg: #07050f; --surface: #0e0a1d; --raise: #181033; --line: #2d2152;
   --fg: #efeaff; --muted: #9a92c0;
-  --buy: #2dffb4; --sell: #ff4d6d; --accent: #ff2e93; --warn: #ffb629;
+  --buy: #2dffb4; --sell: #2dffb9; --accent: #2dffb4; --warn: #ffb629;
   --c50: #52e3ff; --c100: #b78cff; --c200: #f3efff; --open: #2dd4bf;
   --kz-lon: rgba(255,182,41,.14); --kz-ny: rgba(45,255,180,.10); --kz-pm: rgba(183,140,255,.12); --kz-asia: rgba(82,227,255,.07);
   --ui: "Chakra Petch", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -265,18 +265,18 @@ button[aria-pressed="true"] { border-color: var(--hud); box-shadow: 0 0 0 1px va
       <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#150d2e" stroke="#ff2e93" stroke-width="2"/><path d="M8 28l7-8 5 5 7-11 5 6" fill="none" stroke="#2dffb4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <div><h1>RODORT AI</h1><div class="sub" id="upd"></div></div>
     </div>
-    <div class="stat"><span class="k">India time</span><b id="clk">--:--:--</b></div>
-    <div class="stat"><span class="k">Market</span><b id="sess">...</b></div>
-    <div class="stat"><span class="k">Next big news</span><b id="nextnews">...</b></div>
-    <div class="stat"><span class="k">Setups now</span><b id="nsig">...</b></div>
-    <button id="themeBtn" aria-label="Switch between automatic, light and dark theme">Theme: Dark</button>
+    <div class="stat"><span class="k">HORA DE LA INDIA</span><b id="clk">--:--:--</b></div>
+    <div class="stat"><span class="k">MERCADO</span><b id="sess">...</b></div>
+    <div class="stat"><span class="k">PROXIMA NOTICIAS</span><b id="nextnews">...</b></div>
+    <div class="stat"><span class="k">CONFIGURAR</span><b id="nsig">...</b></div>
+    <button id="themeBtn" aria-label="Switch between automatic, light and dark theme">Tema: Dark</button>
   </header>
   <div class="tape" aria-label="Latest prices"><div class="tape-track" id="tape"></div></div>
-  <div id="demo" class="banner" hidden>Demo data: made-up prices and sample news so you can see the layout. Your GitHub page uses real prices and the real calendar.</div>
+  <div id="demo" class="banner" hidden>RODORT RD.</div>
   <div id="loadErr" class="banner" hidden></div>
   <section class="hero">
     <div class="hud">
-      <div class="rc-head"><h2>Currency strength, last 24 hours</h2><span class="note">Each line is a pair. Bright lines have a signal. Pulses run from the weaker currency to the stronger one.</span></div>
+      <div class="rc-head"><h2>EL CENTRO DE LAS DIVISAS 24/7</h2><span class="note">RODORT AI VIEW</span></div>
       <div class="rc-body"><canvas id="radar" role="img" aria-label="Web of the eight major currencies, ranked by how strong each has been today"></canvas><div class="rank" id="rank"></div></div>
     </div>
     <div class="hud top" id="top"></div>
@@ -298,11 +298,11 @@ button[aria-pressed="true"] { border-color: var(--hud); box-shadow: 0 0 0 1px va
       <div class="chips" id="tfs" role="group" aria-label="Timeframe"></div>
       <div class="chips" id="views" role="group" aria-label="Chart type">
         <button data-v="chart" aria-pressed="true">SCANNER RD</button>
-        <button data-v="live" aria-pressed="false">TRADING VIEW</button>
+        <button data-v="live" aria-pressed="false">TRADING RD</button>
       </div>
-      <div class="zoom" id="zoomBox"><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="zfit">Fit</button></div>
+      <div class="zoom" id="zoomBox"><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="zfit">Ajustar</button></div>
     </div>
-    <div class="tools" id="toggleRow"><div class="chips" id="toggles" role="group" aria-label="Chart layers"></div><button id="tglReset" title="Back to the clean default layers">Reset layers</button></div>
+    <div class="tools" id="toggleRow"><div class="chips" id="toggles" role="group" aria-label="Chart layers"></div><button id="tglReset" title="Back to the clean default layers">Restablecer</button></div>
     <div class="chartbox" id="box">
       <canvas id="cv" role="img" aria-label="Price chart with signal, zones and levels"></canvas>
       <div class="tip" id="tip" hidden></div>
@@ -328,16 +328,16 @@ button[aria-pressed="true"] { border-color: var(--hud); box-shadow: 0 0 0 1px va
   <div class="card sig" id="signal"></div>
   <div class="cols">
     <div class="card"><h2 id="wfTitle">Multi-timeframe workflow</h2><div id="wf"></div></div>
-    <div class="card"><h2>Strategies</h2><div class="chips" id="fam" role="group" aria-label="Strategy group"></div><div class="scroll" id="strats" style="margin-top:6px"></div></div>
+    <div class="card"><h2>Estrategias</h2><div class="chips" id="fam" role="group" aria-label="Strategy group"></div><div class="scroll" id="strats" style="margin-top:6px"></div></div>
   </div>
   <div class="cols">
-    <div class="card"><h2>Trend, averages and range</h2><div id="trend"></div></div>
-    <div class="card"><h2>Patterns</h2><div class="scroll" id="pats"></div></div>
-    <div class="card"><h2>Key levels</h2><div class="scroll" id="levels"></div></div>
+    <div class="card"><h2>Tendencia Promedio y Rango</h2><div id="trend"></div></div>
+    <div class="card"><h2>Patrones</h2><div class="scroll" id="pats"></div></div>
+    <div class="card"><h2>Niveles Clave</h2><div class="scroll" id="levels"></div></div>
   </div>
   <div class="card" id="newsCard">
-    <h2 id="newsTitle">Fundamental news</h2>
-    <div class="nlegend"><span><i class="imp high"></i> High impact</span><span><i class="imp medium"></i> Medium</span><span><i class="imp low"></i> Low</span><span id="newsNote"></span></div>
+    <h2 id="newsTitle">Noticias Fundamentales</h2>
+    <div class="nlegend"><span><i class="imp high"></i>Alto Impacto</div>span><span><i class="imp medium"></i> Medium</span><span><i class="imp low"></i> Bajo</span><span id="newsNote"></span></div>
     <div class="newsbox" id="news"></div>
   </div>
   <div class="sub">Signals are mechanical setups, not predictions or financial advice. Risk 1% or less per trade and paper trade first. Do not open new trades just before or after high-impact news.</div>
