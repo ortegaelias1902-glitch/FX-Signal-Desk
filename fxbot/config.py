@@ -10,10 +10,10 @@ DEFAULTS: dict = {
     # which strategies may produce signals (names from fxbot.strategies.STRATEGIES). None = all of them
     "strategies": {"enabled": None},
     "risk": {
-        "account": 10000.0,           # account size used for position sizing
-        "risk_pct": 1.0,              # % of the account risked per trade
-        "max_risk_pct": 2.0,          # a trade that would risk more than this is rejected
-        "min_rr": 1.5,                # minimum reward-to-risk to the final target
+        "account": 100.0,           # account size used for position sizing
+        "risk_pct": 5.0,           # % of the account risked per trade
+        "max_risk_pct": 7.0,      # a trade that would risk more than this is rejected
+        "min_rr": 2.5,              # minimum reward-to-risk to the final target
         "min_rr_family": {"mean_reversion": 1.0},  # mean reversion targets the middle band, so it gets a lower bar
         "stop_atr_min": 0.4,          # stop must be at least this many ATR away (too tight = noise)
         "stop_atr_max": 4.0,          # ...and at most this many (too wide = bad trade)
